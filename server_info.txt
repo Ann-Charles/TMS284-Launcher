@@ -1,0 +1,14 @@
+# ---------------------------------------------------------------
+#  server_info (TMS284)
+#  Edit any value below, then run built.bat and press 1.
+#  The values are compiled into the launcher, no code changes needed.
+# ---------------------------------------------------------------
+
+IP: 127.0.0.1
+Launcher name: TMS284
+Slogan: TMS284 私人服务器
+Tagline: 选择你的英雄，书写你的传说。
+Launch panel: TMS284 终端
+Launch description: 通过原生 MachineIdLib 繁中补丁直连本地 TMS284.1 服务端并自动登入。
+Footer text: TMS284 本地启动器
+Game version: v284

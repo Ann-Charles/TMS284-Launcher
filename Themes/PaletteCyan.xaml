@@ -1,0 +1,26 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- STARRY VIOLET PALETTE - sampled from Meilin login art -->
+    <Color x:Key="PrimaryAccentColor">#4FE0FF</Color>
+    <Color x:Key="SecondaryAccentColor">#9B7BFF</Color>
+    <Color x:Key="AccentGlowColor">#504FE0FF</Color>
+
+    <Color x:Key="BackgroundDeepColor">#100B20</Color>
+    <Color x:Key="BackgroundCardColor">#1D1440</Color>
+    <Color x:Key="BackgroundElevatedColor">#291C4E</Color>
+    <Color x:Key="BackgroundHoverColor">#352563</Color>
+    <Color x:Key="GlassFillColor">#B8241A4A</Color>
+
+    <Color x:Key="TextPrimaryColor">#F3EEFF</Color>
+    <Color x:Key="TextSecondaryColor">#BEB1E2</Color>
+    <Color x:Key="TextMutedColor">#867AA8</Color>
+
+    <Color x:Key="SuccessColor">#3BE8B0</Color>
+    <Color x:Key="ErrorColor">#FF5C7A</Color>
+    <Color x:Key="WarningColor">#FFC85A</Color>
+
+    <Color x:Key="BorderColor">#3B2D66</Color>
+    <Color x:Key="BorderGlowColor">#6650C8</Color>
+
+</ResourceDictionary>
